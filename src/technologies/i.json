@@ -324,6 +324,16 @@
     "saas": true,
     "website": "https://www.ibexa.co"
   },
+  "IceWarp": {
+    "cats": [
+      30
+    ],
+    "headers": {
+      "Server": "^IceWarp/(\\d+\\.\\d+\\.\\d+(?:\\.\\d+)?)\\;version:\\1"
+    },
+    "icon": "IceWarp.png",
+    "website": "https://www.icewarp.com"
+  },
   "Icegram": {
     "cats": [
       32,

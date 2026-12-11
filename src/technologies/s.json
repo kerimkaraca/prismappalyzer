@@ -98,6 +98,16 @@
     "scriptSrc": "\\.gigya\\.com/JS/gigya\\.js",
     "website": "https://www.sap.com/uk/acquired-brands/what-is-gigya.html"
   },
+  "SAP SuccessFactors": {
+    "cats": [
+      101
+    ],
+    "icon": "SAP.svg",
+    "text": [
+      "SAP SuccessFactors HCM suite Release: Release build (\\d{4}p\\d+\\w?)\\.\\;version:\\1"
+    ],
+    "website": "https://www.sap.com/products/hcm.html"
+  },
   "SAP Upscale Commerce": {
     "cats": [
       6
@@ -10629,12 +10639,29 @@
     "cats": [
       18
     ],
+    "cookies": {
+      "org.springframework.web.servlet.i18n.CookieLocaleResolver.LOCALE": ""
+    },
     "headers": {
       "X-Application-Context": ""
     },
     "icon": "Spring.png",
     "implies": "Java",
+    "text": [
+      "No static resource [^\\s\"<]*\\."
+    ],
     "website": "https://spring.io/"
+  },
+  "Spring Boot": {
+    "cats": [
+      18
+    ],
+    "html": [
+      "<h1>Whitelabel Error Page</h1>"
+    ],
+    "icon": "Spring.png",
+    "implies": "Spring",
+    "website": "https://spring.io/projects/spring-boot"
   },
   "Spring Metrics": {
     "cats": [
@@ -10646,6 +10673,20 @@
     },
     "saas": true,
     "website": "https://springmetrics.com"
+  },
+  "Spring Security": {
+    "cats": [
+      69
+    ],
+    "html": [
+      "<form[^>]+action=\"[^\"]*j_spring_security_check"
+    ],
+    "icon": "Spring.png",
+    "implies": "Spring",
+    "text": [
+      "\\borg\\.springframework\\.security\\.(?:web|authentication|access)\\.\\w+"
+    ],
+    "website": "https://spring.io/projects/spring-security"
   },
   "Spring for creators": {
     "cats": [
@@ -12978,7 +13019,8 @@
     "oss": true,
     "scriptSrc": [
       "/(?:S|s)ummernote(?:\\.min)?\\.js",
-      "/summernote(?:@|-)([\\d\\.]+)/\\;version:\\1"
+      "/summernote(?:@|-)([\\d\\.]+)/\\;version:\\1",
+      "/summernote/(\\d+\\.\\d+\\.\\d+)/\\;version:\\1"
     ],
     "website": "https://summernote.org"
   },
@@ -13752,11 +13794,19 @@
     ],
     "description": "Swiper is a JavaScript library that creates modern touch sliders with hardware-accelerated transitions.",
     "dom": "div[data-swiper-slide-index], [swiper-container]",
+    "html": [
+      "<link[^>]+href=\"[^\"]*swiper@(\\d+\\.\\d+\\.\\d+)/swiper-bundle(?:\\.min)?\\.css\\;version:\\1"
+    ],
     "icon": "Swiper.svg",
     "js": {
       "Swiper": ""
     },
-    "scriptSrc": "swiper(?:\\.min)?\\.js",
+    "scriptSrc": [
+      "swiper(?:\\.min)?\\.js",
+      "swiper@(\\d+\\.\\d+\\.\\d+)/\\;version:\\1",
+      "/Swiper/(\\d+\\.\\d+\\.\\d+)/swiper\\;version:\\1",
+      "swiper-(\\d+\\.\\d+\\.\\d+)/swiper-bundle\\;version:\\1"
+    ],
     "website": "https://swiperjs.com"
   },
   "Swoogo": {

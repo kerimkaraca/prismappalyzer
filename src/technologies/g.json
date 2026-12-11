@@ -235,7 +235,11 @@
       "gsap.version": "([\\d.]+)\\;version:\\1",
       "gsapVersions": ""
     },
-    "scriptSrc": "TweenMax(?:\\.min)?\\.js",
+    "scriptSrc": [
+      "TweenMax(?:\\.min)?\\.js",
+      "/gsap/(\\d+\\.\\d+\\.\\d+)/gsap(?:\\.min)?\\.js\\;version:\\1",
+      "gsap@(\\d+\\.\\d+\\.\\d+)/\\;version:\\1"
+    ],
     "website": "https://greensock.com/gsap"
   },
   "GTranslate": {
@@ -522,7 +526,10 @@
       "poa"
     ],
     "saas": true,
-    "scriptSrc": "\\.geetest\\.com/",
+    "scriptSrc": [
+      "\\.geetest\\.com/",
+      "static\\.geetest\\.com/static/js/\\w+\\.(\\d+\\.\\d+\\.\\d+)-\\;version:\\1"
+    ],
     "website": "https://www.geetest.com"
   },
   "Geggio": {

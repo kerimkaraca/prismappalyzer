@@ -926,6 +926,16 @@
     "scriptSrc": "/wp-content/plugins/mailchimp-for-wp/.+\\.js(?:\\?ver=(\\d+(?:\\.\\d+)+))?\\;version:\\1",
     "website": "https://www.mc4wp.com"
   },
+  "MailEnable": {
+    "cats": [
+      30
+    ],
+    "icon": "MailEnable.png",
+    "scriptSrc": [
+      "/Mondo/lang/sys/Scripts/LIBCore_(\\d+\\.\\d+)\\.js\\;version:\\1"
+    ],
+    "website": "https://www.mailenable.com"
+  },
   "MailOptin": {
     "cats": [
       5,
@@ -3746,10 +3756,25 @@
       "X-Powered-By": "^ASP\\.NET",
       "set-cookie": "\\.AspNetCore"
     },
-    "html": "<input[^>]+name=\"__VIEWSTATE",
+    "html": [
+      "<input[^>]+name=\"__VIEWSTATE",
+      "<h1>Server Error in '[^']*' Application",
+      "<b>Version Information:</b>(?:&nbsp;|\\s)*Microsoft \\.NET Framework Version:[\\d.]+; ASP\\.NET Version:(\\d+\\.\\d+)\\.(\\d+(?:\\.\\d+)?)\\;version:\\1.\\2"
+    ],
     "icon": "Microsoft ASP.NET.svg",
     "url": "\\.aspx?(?:$|\\?)",
     "website": "https://www.asp.net"
+  },
+  "Microsoft ASP.NET MVC": {
+    "cats": [
+      18
+    ],
+    "headers": {
+      "X-AspNetMvc-Version": "^(\\d+\\.\\d+)\\;version:\\1"
+    },
+    "icon": "Microsoft ASP.NET.svg",
+    "implies": "Microsoft ASP.NET",
+    "website": "https://dotnet.microsoft.com/apps/aspnet/mvc"
   },
   "Microsoft Advertising": {
     "cats": [
@@ -3814,6 +3839,30 @@
     "oss": true,
     "website": "https://github.com/AzureAD/microsoft-authentication-library-for-js"
   },
+  "Microsoft Authentication Library": {
+    "cats": [
+      69
+    ],
+    "icon": "Microsoft.svg",
+    "scriptSrc": [
+      "alcdn\\.msauth\\.net/(?:browser|lib)/(\\d+\\.\\d+\\.\\d+)/js/msal\\;version:\\1"
+    ],
+    "website": "https://learn.microsoft.com/entra/identity-platform/msal-overview"
+  },
+  "Microsoft Azure Application Gateway": {
+    "cats": [
+      64
+    ],
+    "headers": {
+      "Server": "^Microsoft-Azure-Application-Gateway/v?(\\d+)\\;version:\\1"
+    },
+    "html": [
+      "<center>Microsoft-Azure-Application-Gateway/v(\\d+)</center>\\;version:\\1"
+    ],
+    "icon": "Azure.svg",
+    "implies": "Azure",
+    "website": "https://azure.microsoft.com/products/application-gateway"
+  },
   "Microsoft Azure Maps": {
     "cats": [
       35,
@@ -3846,7 +3895,10 @@
       "freemium"
     ],
     "saas": true,
-    "scriptSrc": "www\\.clarity\\.ms/.+/([\\d.]+)/clarity\\.js\\;version:\\1",
+    "scriptSrc": [
+      "www\\.clarity\\.ms/.+/([\\d.]+)/clarity\\.js\\;version:\\1",
+      "(?:www|scripts)\\.clarity\\.ms/(?:.+/)?(\\d+\\.\\d+\\.\\d+)(-beta)?/clarity\\.js\\;version:\\1\\2"
+    ],
     "website": "https://clarity.microsoft.com"
   },
   "Microsoft Dynamics 365 Commerce": {
@@ -4993,7 +5045,7 @@
       "MySQL"
     ],
     "meta": {
-      "generator": "by modified eCommerce Shopsoftware"
+      "generator": "by modified eCommerce Shopsoftware (\\d+)?\\;version:\\1"
     },
     "oss": true,
     "website": "https://www.modified-shop.org"

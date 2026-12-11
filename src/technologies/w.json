@@ -4837,6 +4837,9 @@
       "onetime"
     ],
     "requires": "WordPress",
+    "scriptSrc": [
+      "/wp-content/plugins/js_composer/assets/js/dist/js_composer_front(?:\\.min)?\\.js\\?ver=(\\d+(?:\\.\\d+)+)\\;version:\\1"
+    ],
     "website": "https://wpbakery.com"
   },
   "wpCache": {

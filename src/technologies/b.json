@@ -2055,6 +2055,27 @@
     "saas": true,
     "website": "https://billgang.com"
   },
+  "Bimser eBA": {
+    "cats": [
+      13
+    ],
+    "icon": "Bimser eBA.png",
+    "scriptSrc": [
+      "/eba\\.net/[^?]*bundle_login\\.min\\.js\\?version=(\\d+\\.\\d+\\.\\d+(?:\\.\\d+)?)\\;version:\\1"
+    ],
+    "website": "https://www.bimser.com"
+  },
+  "Binalyze AIR": {
+    "cats": [
+      19
+    ],
+    "html": [
+      "data-test-id=\"text-auth-version\">v(\\d+\\.\\d+\\.\\d+)<\\;version:\\1",
+      "<title>[^<]*(?:AIR \\| Binalyze|Cisco XDR Forensics \\| Cisco)</title>"
+    ],
+    "icon": "Binalyze AIR.png",
+    "website": "https://www.binalyze.com/air"
+  },
   "Binance Pay": {
     "cats": [
       41

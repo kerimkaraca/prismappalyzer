@@ -1034,6 +1034,12 @@
       "recurring"
     ],
     "saas": true,
+    "scriptSrc": [
+      "js-agent\\.newrelic\\.com/nr-(?:loader-)?(?:spa|rum|full)?-?(\\d+\\.\\d+\\.\\d+)(?:\\.min)?\\.js\\;version:\\1"
+    ],
+    "scripts": [
+      "see nr-loader-(?:rum|spa|full)-(\\d+\\.\\d+\\.\\d+)(?:\\.min)?\\.js\\.LICENSE\\.txt\\;version:\\1"
+    ],
     "website": "https://newrelic.com"
   },
   "New UI": {
@@ -1469,6 +1475,9 @@
       "Server": "nginx(?:/([\\d.]+))?\\;version:\\1",
       "X-Fastcgi-Cache": ""
     },
+    "html": [
+      "<center>nginx/(\\d+\\.\\d+\\.\\d+)</center>\\;version:\\1"
+    ],
     "icon": "Nginx.svg",
     "website": "http://nginx.org/en"
   },
