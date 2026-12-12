@@ -842,6 +842,10 @@
       "kendo": "",
       "kendo.version": "^(.+)$\\;version:\\1"
     },
+    "scriptSrc": [
+      "(?:kendo\\.cdn\\.telerik\\.com|cdn\\.kendostatic\\.com)/(\\d{4}\\.\\d\\.\\d+)/\\;version:\\1",
+      "/kendo/(?:js/)?(\\d{4}\\.\\d\\.\\d+)/\\;version:\\1"
+    ],
     "website": "https://www.telerik.com/kendo-ui"
   },
   "Kenect": {
@@ -2233,7 +2237,8 @@
     ],
     "description": "Kong is an open-source API gateway and platform that acts as middleware between compute clients and the API-centric applications.",
     "headers": {
-      "via": "^kong/([\\d\\.]+)(?:.+)?$\\;version:\\1"
+      "Server": "^kong/(\\d+\\.\\d+\\.\\d+(?:\\.\\d+)?)\\;version:\\1",
+      "via": "(?:^|[\\s,])kong/(\\d+\\.\\d+\\.\\d+(?:\\.\\d+)?)\\;version:\\1"
     },
     "icon": "Kong.svg",
     "oss": true,

@@ -3338,9 +3338,13 @@
     "cats": [
       6
     ],
+    "headers": {
+      "X-Powered-By": "^Ticimax"
+    },
     "icon": "Ticimax.png",
     "scriptSrc": [
-      "cdn\\.ticimax\\.com/"
+      "cdn\\.ticimax\\.com/",
+      "assets\\.ticimax\\.cloud/Version/v(\\d+\\.\\d+\\.\\d+)/\\;version:\\1"
     ],
     "website": "https://www.ticimax.com"
   },

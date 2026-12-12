@@ -290,6 +290,9 @@
       "Laravel": ""
     },
     "oss": true,
+    "scripts": [
+      "\"notifier\":\"Laravel Client\",\"language\":\"PHP\",\"framework_version\":\"(\\d+\\.\\d+\\.\\d+)\"\\;version:\\1"
+    ],
     "website": "https://laravel.com"
   },
   "Laravel Echo": {
@@ -491,6 +494,17 @@
       "layup\\.co\\.za"
     ],
     "website": "https://layup.co.za"
+  },
+  "LayerSlider": {
+    "cats": [
+      5
+    ],
+    "icon": "LayerSlider.svg",
+    "implies": "WordPress",
+    "meta": {
+      "generator": "^Powered by LayerSlider (\\d+\\.\\d+\\.\\d+)\\;version:\\1"
+    },
+    "website": "https://layerslider.com"
   },
   "Layers": {
     "cats": [

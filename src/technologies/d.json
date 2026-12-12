@@ -1730,6 +1730,16 @@
     ],
     "website": "https://www.deutschepost.de"
   },
+  "DevExpress Blazor": {
+    "cats": [
+      12
+    ],
+    "icon": "DevExpress.png",
+    "scriptSrc": [
+      "_content/DevExpress\\.Blazor[\\w.]*/[^?]+\\?v=(\\d+\\.\\d+\\.\\d+(?:\\.\\d+)?)\\;version:\\1"
+    ],
+    "website": "https://www.devexpress.com/blazor/"
+  },
   "DevExtreme": {
     "cats": [
       66
@@ -1746,6 +1756,10 @@
       "DevExpress._DEVEXTREME_BUNDLE_INITIALIZED": ""
     },
     "oss": true,
+    "scriptSrc": [
+      "/dx\\.all\\.(\\d+\\.\\d+\\.\\d+)\\.js\\;version:\\1",
+      "/dxTreme/(\\d+\\.\\d+\\.\\d+)/\\;version:\\1"
+    ],
     "website": "https://js.devexpress.com"
   },
   "DevRev": {
@@ -2578,7 +2592,11 @@
     },
     "cpe": "cpe:2.3:a:djangoproject:django:*:*:*:*:*:*:*:*",
     "description": "Django is a Python-based free and open-source web application framework.",
-    "html": "(?:powered by <a[^>]+>Django ?([\\d.]+)?<\\/a>|<input[^>]*name=[\"']csrfmiddlewaretoken[\"'][^>]*>)\\;version:\\1",
+    "html": [
+      "(?:powered by <a[^>]+>Django ?([\\d.]+)?<\\/a>|<input[^>]*name=[\"']csrfmiddlewaretoken[\"'][^>]*>)\\;version:\\1",
+      "you have <code>DEBUG = True</code> in",
+      "<th>Django Version:</th>\\s*<td>(\\d+\\.\\d+(?:\\.\\d+)?)</td>\\;version:\\1"
+    ],
     "icon": "Django.png",
     "implies": "Python",
     "js": {

@@ -187,6 +187,9 @@
     "js": {
       "vtex": ""
     },
+    "meta": {
+      "generator": "^vtex\\.render-server@"
+    },
     "pricing": [
       "payg"
     ],

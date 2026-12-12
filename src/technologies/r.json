@@ -1967,6 +1967,17 @@
     "saas": true,
     "website": "https://www.gluster.org"
   },
+  "Red Hat JBoss EAP": {
+    "cats": [
+      22
+    ],
+    "html": [
+      "<title>Welcome to JBoss EAP (\\d+)</title>\\;version:\\1"
+    ],
+    "icon": "JBoss Application Server.png",
+    "implies": "Java",
+    "website": "https://www.redhat.com/en/technologies/jboss-middleware/application-platform"
+  },
   "Red je Pakketje": {
     "cats": [
       99

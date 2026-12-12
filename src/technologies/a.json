@@ -3489,6 +3489,17 @@
     "saas": true,
     "website": "https://www.aivo.co"
   },
+  "Ajax Control Toolkit": {
+    "cats": [
+      59
+    ],
+    "icon": "DevExpress.png",
+    "implies": "Microsoft ASP.NET",
+    "scriptSrc": [
+      "AjaxControlToolkit(?:%2c|,)\\+?\\s*Version(?:%3d|=)(\\d+\\.\\d+\\.\\d+)\\;version:\\1"
+    ],
+    "website": "https://github.com/DevExpress/AjaxControlToolkit"
+  },
   "Ajax.NET Professional": {
     "cats": [
       12
@@ -4696,7 +4707,7 @@
     },
     "description": "AWS ELB is a network load balancer service provided by Amazon Web Services for distributing traffic across multiple targets, such as Amazon EC2 instances, containers, IP addresses, and Lambda functions.",
     "headers": {
-      "Server": "awselb"
+      "Server": "^awselb(?:/(\\d+\\.\\d+))?\\;version:\\1"
     },
     "icon": "Amazon ELB.svg",
     "implies": "Amazon Web Services",
@@ -5828,6 +5839,9 @@
       "Server": "^Apache-Coyote",
       "X-Powered-By": "\\bTomcat\\b(?:-([\\d.]+))?\\;version:\\1"
     },
+    "html": [
+      "<(?:title|h3)>Apache Tomcat/(\\d+\\.\\d+\\.\\d+(?:-M\\d+)?)\\b\\;version:\\1"
+    ],
     "icon": "Apache Tomcat.svg",
     "implies": "Java",
     "website": "http://tomcat.apache.org"
@@ -6112,7 +6126,10 @@
       "payg"
     ],
     "saas": true,
-    "scriptSrc": "adrum",
+    "scriptSrc": [
+      "adrum",
+      "cdn\\.appdynamics\\.com/adrum/adrum-(\\d+\\.\\d+\\.\\d+)\\.(\\d+)\\.js\\;version:\\1.\\2"
+    ],
     "website": "https://appdynamics.com"
   },
   "AppNexus": {
@@ -6362,7 +6379,7 @@
     ],
     "description": "Application Request Routing (ARR) is an extension to Internet Information Server (IIS), which enables an IIS server to function as a load balancer.",
     "headers": {
-      "X-Powered-By": "^ARR/([\\d\\.]+)$\\;version:\\1"
+      "X-Powered-By": "(?:^|,\\s*)ARR/(\\d+\\.\\d+)\\;version:\\1"
     },
     "icon": "Microsoft.svg",
     "implies": "IIS",
@@ -6841,6 +6858,16 @@
     ],
     "saas": true,
     "website": "https://argentotheme.com"
+  },
+  "ArkSigner": {
+    "cats": [
+      59
+    ],
+    "icon": "ArkSigner.png",
+    "scriptSrc": [
+      "ArkSignerJS-(\\d+\\.\\d+\\.\\d+(?:\\.\\d+)?)(?:\\.min)?\\.js\\;version:\\1"
+    ],
+    "website": "https://www.arksigner.com"
   },
   "Arketa": {
     "cats": [
@@ -8886,6 +8913,17 @@
     "icon": "Azure.svg",
     "implies": "Azure",
     "website": "https://docs.microsoft.com/en-us/azure/frontdoor/"
+  },
+  "Azure Functions": {
+    "cats": [
+      62
+    ],
+    "icon": "Azure.svg",
+    "implies": "Azure",
+    "text": [
+      "Your Functions (\\d+\\.\\d+) app is up and running\\;version:\\1"
+    ],
+    "website": "https://azure.microsoft.com/products/functions"
   },
   "Azure Monitor": {
     "cats": [

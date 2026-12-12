@@ -130,12 +130,26 @@ prismappalyzer https://example.com
 
 ### Chrome extension
 
+`manifest.json` is generated and not committed. Generate the Manifest V3 version (and link the technology files) first:
+
+```sh
+yarn run setup
+```
+
+If you only need the manifest, `yarn run manifest v3` (or `cp src/drivers/webextension/manifest-v3.json src/drivers/webextension/manifest.json`) also works.
+
 * Go to `about:extensions`
 * Enable 'Developer mode'
 * Click 'Load unpacked'
 * Select `src/drivers/webextension`
 
 ### Firefox extension
+
+Firefox needs the Manifest V2 version:
+
+```sh
+yarn run link && yarn run manifest v2
+```
 
 * Go to `about:debugging#/runtime/this-firefox`
 * Click 'Load Temporary Add-on'

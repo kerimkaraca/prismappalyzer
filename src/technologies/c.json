@@ -207,6 +207,9 @@
       "CKEDITOR_BASEPATH": "",
       "apex.libVersions.ckeditor5": "^([\\d\\.])$\\;version:\\1"
     },
+    "scriptSrc": [
+      "cdn\\.ckeditor\\.com/(\\d+\\.\\d+\\.\\d+)/\\;version:\\1"
+    ],
     "website": "http://ckeditor.com"
   },
   "CLIKdata": {
@@ -3678,6 +3681,16 @@
     "icon": "Cisco.svg",
     "saas": true,
     "website": "https://www.cisco.com"
+  },
+  "Cisco Secure Email Gateway": {
+    "cats": [
+      30
+    ],
+    "icon": "Cisco.svg",
+    "text": [
+      "Secure Email Gateway Virtual \\w+ Version: (\\d+\\.\\d+\\.\\d+-\\d+)\\;version:\\1"
+    ],
+    "website": "https://www.cisco.com/site/us/en/products/security/secure-email/index.html"
   },
   "Citizen Space": {
     "cats": [

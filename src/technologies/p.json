@@ -109,6 +109,9 @@
       "X-Powered-By": "^php/?([\\d.]+)?\\;version:\\1"
     },
     "icon": "PHP.svg",
+    "scripts": [
+      "\"notifier\":\"Laravel Client\",\"language\":\"PHP\",\"framework_version\":\"[\\d.]+\",\"language_version\":\"(\\d+\\.\\d+\\.\\d+)\"\\;version:\\1"
+    ],
     "url": "\\.php(?:$|\\?)",
     "website": "http://php.net"
   },
@@ -4361,8 +4364,14 @@
       "X-Powered-By": "^Plesk(?:L|W)in",
       "X-Powered-By-Plesk": "^Plesk"
     },
+    "html": [
+      "<title>[^<]*Plesk Obsidian (\\d+\\.\\d+\\.\\d+)\\;version:\\1"
+    ],
     "icon": "Plesk.png",
     "scriptSrc": "common\\.js\\?plesk",
+    "scripts": [
+      "Jsw\\.UAT\\.init\\(\\{\"versionInfo\":\"(\\d+\\.\\d+\\.\\d+)\"\\;version:\\1"
+    ],
     "website": "https://www.plesk.com/"
   },
   "Plezi": {
@@ -5481,7 +5490,11 @@
       "payg"
     ],
     "saas": true,
-    "scriptSrc": "app\\.posthog\\.com/",
+    "scriptSrc": [
+      "app\\.posthog\\.com/",
+      "(?:eu|us)-assets\\.i\\.posthog\\.com/static/(\\d+\\.\\d+\\.\\d+)/\\;version:\\1",
+      "(?:eu|us)-assets\\.i\\.posthog\\.com/static/[\\w-]+\\.js\\?v=(\\d+\\.\\d+\\.\\d+)\\;version:\\1"
+    ],
     "website": "https://posthog.com"
   },
   "PostNL": {
@@ -6400,6 +6413,17 @@
       "\\.primeai\\.co\\.uk"
     ],
     "website": "https://www.primeai.co.uk"
+  },
+  "PrimeFaces": {
+    "cats": [
+      18
+    ],
+    "icon": "PrimeFaces.png",
+    "implies": "Java",
+    "scriptSrc": [
+      "javax\\.faces\\.resource/[^?]+\\?(?:[^\"']*?&(?:amp;)?)?ln=primefaces(?![\\w-])(?:&(?:amp;)?v=(\\d+\\.\\d+(?:\\.\\d+)?(?:-[\\w]+)?))?\\;version:\\1"
+    ],
+    "website": "https://www.primefaces.org"
   },
   "PrimeGate": {
     "cats": [
@@ -8741,6 +8765,9 @@
     "js": {
       "pma_absolute_uri": ""
     },
+    "scripts": [
+      "arg_separator:\"[^\"]{1,5}\",version:\"(\\d+\\.\\d+\\.\\d+)\\;version:\\1"
+    ],
     "website": "https://www.phpmyadmin.net"
   },
   "phpPgAdmin": {

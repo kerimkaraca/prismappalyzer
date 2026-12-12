@@ -646,7 +646,10 @@
       "freemium",
       "recurring"
     ],
-    "scriptSrc": "oktacdn\\.com/.+/([\\d.]+)/\\;version:\\1",
+    "scriptSrc": [
+      "oktacdn\\.com/.+/([\\d.]+)/\\;version:\\1",
+      "oktacdn\\.com/(?:assets/js/sdk/)?okta-signin-widget/(\\d+\\.\\d+\\.\\d+)/\\;version:\\1"
+    ],
     "website": "https://developer.okta.com"
   },
   "Olapic": {
@@ -1278,7 +1281,8 @@
       "optanon\\.blob\\.core\\.windows\\.net",
       "otSDKStub\\.js",
       "cdn\\.cookielaw\\.org",
-      "optanon\\.blob\\.core\\.windows\\.net"
+      "optanon\\.blob\\.core\\.windows\\.net",
+      "(?:cdn-apac\\.onetrust\\.com|cookie-cdn\\.cookiepro\\.com)/scripttemplates/"
     ],
     "website": "http://www.onetrust.com"
   },
@@ -2372,6 +2376,12 @@
       "freemium"
     ],
     "saas": true,
+    "scriptSrc": [
+      "/libraries/apex/minified/[\\w.]+\\.js\\?v=(\\d+\\.\\d+(?:\\.\\d+)?)\\;version:\\1"
+    ],
+    "scripts": [
+      "apex_version\\s*:\\s*\"(\\d+\\.\\d+(?:\\.\\d+)?)\"\\;version:\\1"
+    ],
     "website": "https://apex.oracle.com"
   },
   "Oracle Application Server": {

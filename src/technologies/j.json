@@ -652,6 +652,9 @@
     },
     "icon": "Jetty.png",
     "implies": "Java",
+    "text": [
+      "Powered by Jetty:// (\\d+\\.\\d+\\.\\d+)\\;version:\\1"
+    ],
     "website": "http://www.eclipse.org/jetty"
   },
   "Jibres": {
@@ -739,6 +742,16 @@
     "saas": true,
     "url": "\\.jimdo(?:site)?\\.com/",
     "website": "https://www.jimdo.com"
+  },
+  "Jira Service Management": {
+    "cats": [
+      13
+    ],
+    "html": [
+      "\"serviceDeskVersion\":\"(\\d+\\.\\d+\\.\\d+)(?:-OD)?\"(?<=id=\"envJson\"[^>]*>[^<]*)\\;version:\\1"
+    ],
+    "icon": "Atlassian Jira.svg",
+    "website": "https://www.atlassian.com/software/jira/service-management"
   },
   "Jirafe": {
     "cats": [

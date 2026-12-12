@@ -1515,6 +1515,18 @@
     ],
     "website": "https://github.com/brainstormforce/header-footer-elementor"
   },
+  "Elementor Pro": {
+    "cats": [
+      51
+    ],
+    "icon": "Elementor.svg",
+    "implies": "Elementor",
+    "scriptSrc": [
+      "/wp-content/plugins/elementor-pro/assets/js/(?:frontend|webpack-pro\\.runtime|elements-handlers)(?:\\.min)?\\.js\\?ver=(\\d+\\.\\d+\\.\\d+)\\;version:\\1",
+      "/wp-content/plugins/elementor-pro/"
+    ],
+    "website": "https://elementor.com/pro/"
+  },
   "ElementsKit": {
     "cats": [
       87
@@ -2511,6 +2523,16 @@
     ],
     "scriptSrc": "cdn\\.enlistly\\.com/",
     "website": "https://enlistly.com"
+  },
+  "Enocta": {
+    "cats": [
+      21
+    ],
+    "icon": "Enocta.png",
+    "text": [
+      "Enocta Platform Versi(?:yon|on) (\\d+\\.\\d+\\.\\d+(?:\\.\\d+)?)\\;version:\\1"
+    ],
+    "website": "https://www.enocta.com"
   },
   "Enonic": {
     "cats": [
@@ -3806,7 +3828,10 @@
       "Ext.version": "^(.+)$\\;version:\\1",
       "Ext.versions.extjs.version": "^(.+)$\\;version:\\1"
     },
-    "scriptSrc": "ext-base\\.js",
+    "scriptSrc": [
+      "ext-base\\.js",
+      "/ext(?:js)?-(\\d+\\.\\d+(?:\\.\\d+)?)/ext-all(?:-debug)?\\.js\\;version:\\1"
+    ],
     "website": "https://www.sencha.com"
   },
   "Extend": {
